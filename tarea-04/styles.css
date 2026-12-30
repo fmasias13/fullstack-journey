@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 2;
+    background-color: #63F8C4;
+}
+header {
+    text-align: center;
+    padding: 5px;
+    border: 0;
+    margin: 0;
+    color: white;
+    background: #03442D;
+}
+.navegacion {
+    text-align: center;
+    gap: 50px;
+    background: #079C68;
+}
+.contenedor {
+    display: flex; /* Pone todo en horizontal */
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+}
+.izquierda {
+    width: 150px;
+    flex-shrink: 0;
+}
+.derecha {
+    flex: 1;
+    background-color: #0BF4A2;
+    border-color: black;
+    border-radius: 2;
+}
+.mis-proyectos {
+    text-align: center;
+    background-color: #8FFAD4;
+}
+.planta {
+    background-color: #05704B;
+    padding: 0;
+}
+img {
+    max-width: 100px;
+}
