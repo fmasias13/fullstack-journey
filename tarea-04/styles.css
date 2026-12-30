@@ -44,6 +44,23 @@ header {
     background-color: #05704B;
     padding: 0;
 }
-img {
-    max-width: 100px;
+.algunos {
+    display: grid;
+    grid-template-columns: 600px 1fr;
+    gap: 20px;
+    align-items: start;
+    border-radius: 8px;
+    border-color: blue;
+}
+.derecha-1 {
+    background-color: #05704B;
+}
+.izquierda-1 {
+    background-color: #079C68;
+}
+.derecha-2 {
+    background-color: #079C68;
+}
+.izquierda-2 {
+    background-color: #05704B;
 }
