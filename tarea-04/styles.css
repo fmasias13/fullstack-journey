@@ -47,7 +47,7 @@ header {
 .algunos {
     display: grid;
     grid-template-columns: 600px 1fr;
-    gap: 20px;
+    gap: 10px;
     align-items: start;
     border-radius: 8px;
     border-color: blue;
@@ -57,10 +57,22 @@ header {
 }
 .izquierda-1 {
     background-color: #079C68;
+    padding: 20px;
 }
 .derecha-2 {
     background-color: #079C68;
 }
 .izquierda-2 {
     background-color: #05704B;
+}
+img {
+    max-width: 600px;
+}
+@media (max-width: 768px) {
+.contenedor {
+    grid-template-columns: 1fr; /* Pasa a 1 sola columna */
+}
+}
+@media (max-width: 500px) {
+    header { padding: 12px; }
 }
