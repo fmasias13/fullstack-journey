@@ -4,6 +4,8 @@
 body {
     margin: 0;
     font-family: 'Courier New', Courier, monospace;
+    background-color: #8E27F5;
+    padding: 30px;
 }
 .contenedor {
     display: flex; /* Pone todo en horizontal */
@@ -15,4 +17,48 @@ body {
 }
 .intrucciones {
     flex: 1;
+}
+.arqueo {
+    background-color: #800BF4;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: #6909C8;
+}
+h1 {
+    text-align: center;
+}
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #52079C;
+    border-radius: 6px;
+    font-size: 16px;
+}
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background-color: #3B0570;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #240344;
+}
+#resultado {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 25px;
 }
