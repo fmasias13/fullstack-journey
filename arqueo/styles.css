@@ -15,8 +15,9 @@ body {
 .bienvenida {
     width: 600px;
 }
-.intrucciones {
+.instruccion {
     flex: 1;
+    background-color: #52079C;
 }
 .arqueo {
     background-color: #800BF4;
@@ -61,4 +62,11 @@ button:hover {
     font-size: 18px;
     font-weight: bold;
     margin-top: 25px;
+}
+@media (max-width: 600px) {
+
+    .columnas-superiores {
+        flex-direction: column;
+    }
+
 }

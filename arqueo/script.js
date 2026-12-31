@@ -25,13 +25,33 @@ function compararArqueo(Total, esperado) {
         return "La caja está cuadrada"
     }
 }
-const boton = document.getElementById("btnCalcular");
-const resultado = document.getElementById("resultado");
+function validarCantidades() {
+    const billetes = [
+        Number(document.getElementById("billete100").value),
+        Number(document.getElementById("billete50").value),
+        Number(document.getElementById("billete20").value),
+        Number(document.getElementById("billete10").value)
+    ];
+    for (let cantidad of billetes) {
+        if (cantidad < 0 || !Number.isInteger(cantidad)) {
+            return false;
+        }
+    }
+    return true;
+}
 boton.addEventListener("click", function() {
+    if (!validarCantidades()) {
+        resultado.textContent = "Ingresa cantidades válidas";
+        return;
+    }
     const total = calcularTotal();
     const esperado = Number(
         document.getElementById("esperado").value
     );
+    if (!Number.isFinite(esperado) || esperado < 0) {
+        resultado.textContent = "Ingresa un monto esperado válido";
+        return;
+    }
     const mensaje = compararArqueo(total, esperado);
-    resultado.textContent = mensaje
+    resultado.textContent = mensaje;
 });
