@@ -1,0 +1,18 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contenedor {
+    display: flex; /* Pone todo en horizontal */
+    flex-direction: row; /* Lo pone al lado del otro cada contenedor */
+    gap: 20px;
+}
+.bienvenida {
+    width: 600px;
+}
+.intrucciones {
+    flex: 1;
+}
