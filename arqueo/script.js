@@ -60,11 +60,3 @@ boton.addEventListener("click", function(){
     const mensaje = compararArqueo(total, esperado);
     resultado.textContent= mensaje
 })
-boton.addEventListener("click", function() { 
-    const total = calcularTotal();
-    const esperado = Number(
-        document.getElementById("esperado").value
-    );
-    const mensaje = compararArqueo(total, esperado);
-    resultado.textContent = mensaje;
-});
