@@ -15,33 +15,38 @@ function calcularTotal() {
 }
 //toxFixed premite mostrar decimales
 //Agregamos las condicionales
-function compararArqueo(Total, esperado) {
-    const diferencia = Total - esperado;
-    if(diferencia < 0) {
-        return "Falta S/" + Math.abs(diferencia).toFixed(2);
+function compararArqueo(total, esperado) {
+    const diferencia = total - esperado
+    if (diferencia < 0) {
+        return "Falta S/" + Math.abs(diferencia).toFixed(2)
     } else if (diferencia > 0) {
-        return "Sobran S/" + diferencia.toFixed(2)
+        return "Sobra S/" + diferencia.toFixed(2)
     } else {
-        return "La caja está cuadrada"
+        return "La caja cuadra"
     }
 }
-function validarCantidades() {
+//agregamos una nueva funcion para verificar cantidades
+function validarCantidades(){
     const billetes = [
         Number(document.getElementById("billete100").value),
         Number(document.getElementById("billete50").value),
         Number(document.getElementById("billete20").value),
-        Number(document.getElementById("billete10").value)
+        Number(document.getElementById("billete10"))
     ];
     for (let cantidad of billetes) {
         if (cantidad < 0 || !Number.isInteger(cantidad)) {
-            return false;
+            return false
         }
+        
     }
-    return true;
+    return true
 }
-boton.addEventListener("click", function() {
-    if (!validarCantidades()) {
-        resultado.textContent = "Ingresa cantidades válidas";
+//modificamos el boton
+const boton = document.getElementById("btnCalcular")
+const resultado =document.getElementById("resultado")
+boton.addEventListener("click", function(){ //boton para validar cantidades
+    if (!validarCantidades()){
+        resultado.textContent = "Ingrese cantidades validas"
         return;
     }
     const total = calcularTotal();
@@ -49,9 +54,17 @@ boton.addEventListener("click", function() {
         document.getElementById("esperado").value
     );
     if (!Number.isFinite(esperado) || esperado < 0) {
-        resultado.textContent = "Ingresa un monto esperado válido";
+        resultado.textContent = "Ingrese un monto esperado valido"
         return;
     }
+    const mensaje = compararArqueo(total, esperado);
+    resultado.textContent= mensaje
+})
+boton.addEventListener("click", function() { //boton para ver diferencias de caja
+    const total = calcularTotal();
+    const esperado = Number(
+        document.getElementById("esperado").value
+    );
     const mensaje = compararArqueo(total, esperado);
     resultado.textContent = mensaje;
 });
