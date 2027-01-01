@@ -31,7 +31,7 @@ function validarCantidades(){
         Number(document.getElementById("billete100").value),
         Number(document.getElementById("billete50").value),
         Number(document.getElementById("billete20").value),
-        Number(document.getElementById("billete10"))
+        Number(document.getElementById("billete10").value)
     ];
     for (let cantidad of billetes) {
         if (cantidad < 0 || !Number.isInteger(cantidad)) {
@@ -44,7 +44,7 @@ function validarCantidades(){
 //modificamos el boton
 const boton = document.getElementById("btnCalcular")
 const resultado =document.getElementById("resultado")
-boton.addEventListener("click", function(){ //boton para validar cantidades
+boton.addEventListener("click", function(){ 
     if (!validarCantidades()){
         resultado.textContent = "Ingrese cantidades validas"
         return;
@@ -60,7 +60,7 @@ boton.addEventListener("click", function(){ //boton para validar cantidades
     const mensaje = compararArqueo(total, esperado);
     resultado.textContent= mensaje
 })
-boton.addEventListener("click", function() { //boton para ver diferencias de caja
+boton.addEventListener("click", function() { 
     const total = calcularTotal();
     const esperado = Number(
         document.getElementById("esperado").value
